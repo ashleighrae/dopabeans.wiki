@@ -9,23 +9,23 @@ Welcome to the dopabeans wiki!
 # Process
 ## Initial Research 
 
-###Literature 
+### Literature 
 
-###Qualitative Enquiry 
+### Qualitative Enquiry 
 
-###Existing Solutions
+### Existing Solutions
 
-##Stand Up 1 
-###Powerpoint 
+## Stand Up 1 
+### Powerpoint 
 
-###Feedback  
+### Feedback  
 
-##Stand Up 2
-###Powerpoint 
+## Stand Up 2
+### Powerpoint 
 
-###Feedback
+### Feedback
 
-##Limitations
+## Limitations
 
 # Project Management 
 include timeline from beginning, repository, task boards, etc. 

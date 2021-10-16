@@ -10,7 +10,7 @@ https://github.com/ashleighrae/dopabeans/wiki/Test
 # Process
 ## Initial Research 
 
-To discover the problem space of adults with ASD we started out with some initial research into the space. 
+To discover the problem space of adults with ASD we started out with some initial research into the space. The initial research consists of literature reviews, qualitative enquiry through surveys, interviews and ethnography and research into existing solutions. The goal of our initial research was to gain an overview of the problem space, then we wanted to be sure that we also gained an understanding of what is currently being done on the area and what solutions already exists. 
 
 ### Literature 
 We conducted literature research into a wide range of sources. Below is the link to our document library in Zotero: 
@@ -32,6 +32,10 @@ The powerpoint from Week 8 is to be found here:
 [Stand Up Week 8 ](https://docs.google.com/presentation/d/1AeKGcGeg_WND1QzqNPgTL5LfSIMi0oq4kU1xQ-thRA8/edit?usp=sharing)
 
 ### Feedback  
+The feedback provided to the team in week 8 was overall 
+* The research conducted I very thorough and shows a good research process 
+* 
+
 
 ## Stand Up Week 10 
 ### Powerpoint 

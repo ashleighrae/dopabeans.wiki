@@ -18,6 +18,7 @@ https://github.com/ashleighrae/dopabeans/wiki/Test
 
 ## Stand Up 1 
 ### Powerpoint 
+[Stand Up 1 Presentation ](https://docs.google.com/presentation/d/1AeKGcGeg_WND1QzqNPgTL5LfSIMi0oq4kU1xQ-thRA8/edit?usp=sharing)
 
 ### Feedback  
 

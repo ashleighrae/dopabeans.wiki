@@ -10,6 +10,8 @@ https://github.com/ashleighrae/dopabeans/wiki/Test
 # Process
 ## Initial Research 
 
+To discover the problem space of adults with ASD we started out with some initial research into the space. 
+
 ### Literature 
 We conducted literature research into a wide range of sources. Below is the link to our document library in Zotero: 
 [Dopabeans Zotero Library](https://www.zotero.org/groups/4391016/2021_socialmobile/collections/DGT8GVZ6)
@@ -17,6 +19,8 @@ We conducted literature research into a wide range of sources. Below is the link
 ### Qualitative Enquiry 
 To obtain further information about our target audience we conducted a three semi-structured interviews. The documentation of this can be found in the link below: 
 [Interviews ](https://drive.google.com/drive/folders/1R9DT2f8QT-gKncRerRR3g8W-xArb4I1Y?usp=sharing)
+
+## Design Process framework 
 
 ### Existing Solutions
 

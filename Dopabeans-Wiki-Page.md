@@ -26,7 +26,12 @@ To obtain further information about our target audience we conducted a three sem
 
 ### Existing Solutions
 
-## Design Process framework 
+## Design Process Framework 
+
+### Framework 
+### User Testing 
+### Analyse of User Testing 
+### Future Design Guidelines
 
 ## Stand Up Week 8  
 The scope of the first Stand Up in week 8 was to introduce the audience to our selected space, initial research and provide an overview of how we would continue or work and design process. 

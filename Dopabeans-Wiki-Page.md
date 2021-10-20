@@ -5,9 +5,15 @@ In this Wiki the Dopabeans project Cozmos will be explained and access given to 
 Social & Mobile Computing DECO3500 Sem. 2 2021 
 
 # Project Overview
-https://github.com/ashleighrae/dopabeans/wiki/Test 
+The project Cozmos is a Social & Mobile Computing project created with the goal of making communication and creation of friendships easier for adults with ASD. 
+
+A full project overview on Github is provided via. the following link: https://github.com/ashleighrae/dopabeans/wiki/Test 
 
 # Promotional Material 
+To communicate the message of Cozmos, we have chosen to develop a **Social Media Strategy**. The promotional material is available on the platforms Facebook and Instagram. The goal of the strategy is to gain new users through social media. We choose the Social Media selected due to the age of the target audience, young adults (20-35), being active on these particular platforms. Using these platform we can spread the message and information about Cozmos in a relaxed, creative and fun way. The main means of communication is through several posts, both informative and the more fun memes. We want Cozmos to be connected with a relaxed and fun feeling of inclusivity - an online space for everyone but in particular designed with the ASD user in mind. A series of fun and inspirational hashtags and quotes are designed to help create a big online Cozmos community feeling. 
+
+For access to Facebook page: [Cozmos Facebook Page](https://www.facebook.com/cozmoscommunity) 
+For access to Instagram page: [Cozmos Instagram](https://www.instagram.com/cozmoscommunityy/)
 
 # Prototype
 

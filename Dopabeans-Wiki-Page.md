@@ -69,10 +69,8 @@ Key findings:
 
 ## Design Process Framework 
 Two design frameworks were mainly used as inspiration for our design process.
-1. [The Double Diamond Design Innovation Framework](https://www.designcouncil.org.uk/news-opinion/what-framework-innovation-design-councils-evolved-double-diamond). This model of design fits perfectly into the iterative and user oriented design process that we desired for our project. It consists of four phases: Discover, Define, Develop and Deliver. We started out discovering our target users (Young individuals with ASD), then we defined our scope for the project, made a problem statement and repeated these steps until we were satisfied with the research outcomes. Then using the methods mentioned above we gathered more data and created a fitting Low fidelity prototype. The low fidelity prototype can be viewed here: [Demo of LowFi Prototype ](https://drive.google.com/file/d/12n4BODzOAUFz2LKalev2l4NJ-gAYeNPh/view?usp=sharing). Following the Low Fidelity prototype we conducted user testing and iterated upon the prototype. The current High Fidelity Prototype presented at the Expo was then both user tested and functionality tested as described below. From this we went into the final stage of delivery and create Design Guidelines as outcome. The idea of using the Double Diamond will then be that we continue to repeat this process until we find there is a user product fit. 
-2. The 
-
-### Framework 
+1. [The Double Diamond Design Innovation Framework](https://www.designcouncil.org.uk/news-opinion/what-framework-innovation-design-councils-evolved-double-diamond). This model of design fits perfectly into the iterative and user oriented design process that we desired for our project. It consists of four phases: Discover, Define, Develop and Deliver. We started out discovering our target users (Young individuals with ASD), then we defined our scope for the project, made a problem statement and [Ideation ](https://docs.google.com/document/d/16xubevDlISCibqqW6xEmyGpiAJF7OuDvcktPLJ10aO8/edit?usp=sharing). The steps were repeated until we were satisfied with the research outcomes. Then using the methods mentioned above we gathered more data and created a fitting Low fidelity prototype. The low fidelity prototype can be viewed here: [Demo of LowFi Prototype ](https://drive.google.com/file/d/12n4BODzOAUFz2LKalev2l4NJ-gAYeNPh/view?usp=sharing). Following the Low Fidelity prototype we conducted user testing and iterated upon the prototype. The current High Fidelity Prototype presented at the Expo was then both user tested and functionality tested as described below. From this we went into the final stage of delivery and create Design Guidelines as outcome. The idea of using the Double Diamond will then be that we continue to repeat this process until we find there is a user product fit. 
+2. [The Design Location Dependence Framework:](http://designforlocation.org). This Framework was used to make sure our solution would result in an interactive experience that was both playful and location dependent. We especially used the framework to understand and guide the significance of a strong "Foundation" for our design. "People" and "Resources" were key factors influencing our initial research and guiding us towards creating a problem statement. For the second part of the framework "The Experience" we created a "Narrative" about the young adult with ASD that wanted to create meaningful connections online, but simply was missing a creative free tool to obtain these friendships. The narrative was mainly created from our research findings and later from user testing. Lastly an important aspect of the framework is the "Public Face" to follow this we created a [Social Media Strategy](https://www.canva.com/design/DAEtWPrtCEQ/uYnCl3VN8_vQ9RmOgqs6XA/view?utm_content=DAEtWPrtCEQ&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton) that will represent and showcase how Cozmos will spread into the ASD community and hopefully make a difference. 
 
 ### User Testing 
 User testing summarised results: https://miro.com/app/board/o9J_lpO14YQ=/
@@ -96,8 +94,9 @@ From the User Testing undertaken we have developed the following future Design G
 1. The solution must allow some creative freedom to the users
 2. The solution should be easily organised and must not create "chaos" but allow structure 
 3. The solution is not designated a particular gender 
-4.
-5.
+4. The solution should be promoted in a casual and fun way
+5. The solution must consider user privacy and offer a secure and ethically correct space for its users 
+6. The solution must be developed in a strong co-design process with young individuals with ASD 
 
 By following these Design Guidelines we will ensure to keep a user centred focus in the development of the final product. 
 

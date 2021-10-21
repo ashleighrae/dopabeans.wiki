@@ -64,10 +64,14 @@ Key findings were:
 
 
 ### Existing Solutions
-To understand what solutions currently exists within this space, the team undertook a small research task on finding out what existing solutions exists. 
+To understand what solutions currently exist within this space, the team undertook a small research task on finding out what existing solutions exist. 
 
 Key findings:
 * AAC: Augmentative Alternative Communication - ASD individuals would sometimes prefer to express themselves through other measures than speech. AAC are methods that are used in addition or instead of speech to express one self. 
+* The Meetup: A platform based on organizing events, a way of finding groups in-person/online who share your interests. Can select which day, online/in-person preference, distance, and category.
+* Hiki: Friendship and dating app for Autistic adults. Focuses on celebrating neurodiversity, involvement of the ASD community has been the primary focus. Created because of the difficulties those with autism have with dating apps. 
+* There is a gap for a technology that connects people with autism based on their special interests. 
+* It is important that we create a purely-ASD technology, as it is generally easier to meet and socialise with other neurotypical people, without having to ‘mask’. 
 
 ## Design Process Framework 
 Two design frameworks were mainly used as inspiration for our design process.

@@ -67,6 +67,9 @@ Key findings:
 * AAC: Augmentative Alternative Communication - ASD individuals would sometimes prefer to express themselves through other measures than speech. AAC are methods that are used in addition or instead of speech to express one self. 
 
 ## Design Process Framework 
+Two design frameworks were mainly used as inspiration for our design process.
+1. [The Double Diamond Design Innovation Framework](https://www.designcouncil.org.uk/news-opinion/what-framework-innovation-design-councils-evolved-double-diamond). This model of design fits perfectly into the iterative and user oriented design process that we desired for our project. It consists of four phases: Discover, Define, Develop and Deliver. We started out discovering our target users (Young individuals with ASD), then we defined our scope for the project, made a problem statement and repeated these steps until we were satisfied with the research outcomes. Then using the methods mentioned above we gathered more data and created a fitting Low fidelity prototype. The low fidelity prototype can be viewed here: [Demo of LowFi Prototype ](https://drive.google.com/file/d/12n4BODzOAUFz2LKalev2l4NJ-gAYeNPh/view?usp=sharing). Following the Low Fidelity prototype we conducted user testing and iterated upon the prototype. The current High Fidelity Prototype presented at the Expo was then both user tested and functionality tested as described below. From this we went into the final stage of delivery and create Design Guidelines as outcome. The idea of using the Double Diamond will then be that we continue to repeat this process until we find there is a user product fit. 
+2. The 
 
 ### Framework 
 

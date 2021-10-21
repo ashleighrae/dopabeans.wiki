@@ -37,7 +37,7 @@ The key outcomes from the literature research were:
 * Communication can be difficult for individuals with ASD - this is both due to internal and external factors 
 * Awareness is important when wanting to enhance communication with individuals with ASD 
 
-### Qualitative Enquiry 
+### Qualitative Inquiry 
 To obtain further information about our target audience we conducted three semi-structured interviews. The documentation of this can be found in the link: 
 [Interviews ](https://drive.google.com/drive/folders/1R9DT2f8QT-gKncRerRR3g8W-xArb4I1Y?usp=sharing)
 
@@ -77,9 +77,9 @@ The key themes, & future implications and features.
 
 ### Future Design Guidelines
 From the User Testing undertaken we have developed the following future Design Guidelines and Principles for us to follow in the next iteration of the project: 
-1. 
-2. 
-3.
+1. The solution must allow some creative freedom to the users
+2. The solution should be easily organised and must not create "chaos" but allow structure 
+3. The solution is not designated a particular gender 
 4.
 5.
 

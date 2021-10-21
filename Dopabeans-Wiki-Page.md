@@ -133,7 +133,7 @@ The PowerPoint from Week 10 is to be found here:
 In our project work the limitations have been: 
 * Participants: ASD is a challenging and existing space to study, it takes time to create the right connections and find participants. We now understand how to connect within this space and for future works it will be interesting connection with 2-3 ASD individuals in a Co-Design workshop or activity to further develop the product. 
 * Web clipper: Using our current prototype the user is able to use the chrome extension to copy the link of the resource desired, for future works this will be a web clipper (screenshoot) of content directly into the users collection. 
-* Messaging and chat: In the current prototype the users is able to connect with other users through a simple chat system connected to the individuals board. For future works we would like this to include a private messaging system, so that the users can continue their conversation. 
+* Messaging and chat: In the current prototype the users are able to connect with other users through a simple chat system connected to the individuals board. For future works we would like this to include a private messaging system, so that the users can continue their conversation. 
 * Safety: We have an ethical responsibility to keep Cozmos a safe space and avoid Fake-news and inappropriate content. This will be done through the Social Media strategy securing the right individuals join and a profile system that connects individual users to all content that they create or contribute with.  
 
 # Project Management 

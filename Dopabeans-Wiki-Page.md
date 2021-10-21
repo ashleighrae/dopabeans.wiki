@@ -52,6 +52,7 @@ The key findings from the interviews were:
 *** Ethnographic study and partial Auto Ethnography 
 We quickly discovered that it was important to study the online environments that exists within the ASD space. This let us dive into Facebook and Reddit's many fora and groups about ASD. We conducted our research by observing the posts and the online environment, while at the same time interaction with users through a post. Apart from this one of our members have significant experience within the environment and was able to contribute with important findings throughout the whole research process. 
 Online fora and posts: [Fora and posts ](https://drive.google.com/drive/folders/1-4tBqLcXCsx7xjQfqqcRgQJt-4QFQIiT?usp=sharing)
+[Research Findings from Online Spaces ](https://docs.google.com/document/d/1-Za8g5l1K5klC8seEeTFihuJ6p57vXx56NpYLhYHBxg/edit?usp=sharing)
 
 Key findings were: 
 * The online groups are difficult to interact with, unless you yourself identify as an individual with ASD. Most groups would not allow research and to join groups you will often be asked to promise to not share the content. 

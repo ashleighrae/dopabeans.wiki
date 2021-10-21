@@ -49,7 +49,7 @@ The key findings from the interviews were:
 * Special interest are important. It was expressed that special interests made it easier for the participants to communicate and was something they could talk a lot about.  
 * Is is important to the participants not to be placed into certain degrees of ASD or boxes. When developing a solution we should therefore not try to develop for a certain "degree" of ASD but rather a solution that everyone can use but in particular accommodates ASD users. 
 
-*** Ethnographic study and partial Auto Ethnography 
+### Ethnographic study and partial Auto Ethnography 
 We quickly discovered that it was important to study the online environments that exists within the ASD space. This let us dive into Facebook and Reddit's many fora and groups about ASD. We conducted our research by observing the posts and the online environment, while at the same time interaction with users through a post. Apart from this one of our members have significant experience within the environment and was able to contribute with important findings throughout the whole research process. 
 Online fora and posts: [Fora and posts ](https://drive.google.com/drive/folders/1-4tBqLcXCsx7xjQfqqcRgQJt-4QFQIiT?usp=sharing)
 [Research Findings from Online Spaces ](https://docs.google.com/document/d/1-Za8g5l1K5klC8seEeTFihuJ6p57vXx56NpYLhYHBxg/edit?usp=sharing)

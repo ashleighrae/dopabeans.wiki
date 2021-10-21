@@ -117,6 +117,8 @@ In our project work the limitations have been:
 
 # Project Management 
 This project timeline and scope has been managed using GitHub, by creating issues assigned to individual team members. Overall the work has been divided into development and UX/UI work. All members have contributed to all steps of development and are familiar with the work of the other team members. Communication has primarily been through Facebook Messenger and weekly meetings on Wednesday and Thursdays in the designated studio sessions. 
+* [GitHub Issues ](https://github.com/ashleighrae/dopabeans/issues)
+* [Team Contract ](https://docs.google.com/document/d/1YPgVuPv2SWVhtIoATLcrlsX7aei-5a31YHMX_d37E0k/edit?usp=sharing)
 
 
 # References

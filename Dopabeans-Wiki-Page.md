@@ -1,5 +1,5 @@
 **Welcome to the Dopabeans Wiki!**
-
+![TEST ](https://helpx.adobe.com/content/dam/help/en/photoshop/using/convert-color-image-black-white/jcr_content/main-pars/before_and_after/image-before/Landscape-Color.jpg)
 In this Wiki the Dopabeans project Cozmos will be explained and access given to all sources, research material etc. that is part of the development and creation of this project. The Dopabeans team consist of six members: Ashleigh-Rae O'Neill, Brooke Powell, Cassandra Carse, Cassia Gully, Sophie Bates and Vanessa Ackermann. 
 
 Social & Mobile Computing DECO3500 Sem. 2 2021 

@@ -38,7 +38,9 @@ To obtain further information about our target audience we conducted three semi-
 ### User Testing 
 User testing analysis: https://miro.com/app/board/o9J_lpO14YQ=/
 
-### Analyse of User Testing 
+### Analysis of User Testing 
+The key themes, & future implications and features.
+
 ### Future Design Guidelines
 
 ## Stand Up Week 8  

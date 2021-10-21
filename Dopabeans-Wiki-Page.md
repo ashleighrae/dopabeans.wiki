@@ -26,6 +26,7 @@ To discover the problem space of adults with ASD we started out with some initia
 ### Literature 
 We conducted literature research into a wide range of sources. Below is the link to our document library in Zotero: 
 [Dopabeans Zotero Library](https://www.zotero.org/groups/4391016/2021_socialmobile/collections/DGT8GVZ6) 
+
 All members of the team shared their reading to the Dopabeans Zotero and read through what the other members had added to the library. 
 Key findings were written down and used for the first assessment. 
 

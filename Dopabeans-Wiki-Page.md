@@ -60,8 +60,10 @@ Key findings:
 ### User Testing 
 User testing analysis: https://miro.com/app/board/o9J_lpO14YQ=/
 
+Functionality Results:
+
 ### Analysis of User Testing 
-The key themes, & future implications and features.
+![](file:///Users/brookepowell/Desktop/Functionality%20Results.png)
 
 ### Future Design Guidelines
 

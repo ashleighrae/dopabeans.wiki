@@ -74,7 +74,15 @@ Key findings:
 User testing analysis: https://miro.com/app/board/o9J_lpO14YQ=/
 
 ### Analysis of User Testing 
-The key themes, & future implications and features.
+The two users testing the prototype have ASD, making their interpretation of the system particularly noteworthy given the target user group of the application. 
+
+The system goal was consistently understood across test users, with both participants identifying it as a space for users to share knowledge around a special interest and connect with others over shared ones. Further, they both agreed that the format is particularly effective for people with ASD in allowing for organisation of special interests and niche collections. 
+
+The Facebook and Instagram social media pages received great feedback and engagement, with both participants commenting on posts resonating well with their experiences and finding memes funny. Their comments highlighted that the social media page was a good balance of comedic, welcoming, and relatable messages. One participant thought the marketing could be slightly more explicit for ASD people, a future implication of this will be to provide an about section of the website discussing the inspiration of Cozmos and a social media post saying Cozmos is neurodiverse friendly.
+
+Based on additional feedback, future considerations for functionality include: privacy features for messaging and personal spaces, bookmark resources, mark favourite spaces or collections, an explore page, and ‘add’ friends.
+
+Navigation was consistently identified, verbally and through user hesitation, as an area needing improvement. Providing a visual indication of where the user is within Cozmos is a definite future feature for the GUI.
 
 ### Future Design Guidelines
 From the User Testing undertaken we have developed the following future Design Guidelines and Principles for us to follow in the next iteration of the project: 

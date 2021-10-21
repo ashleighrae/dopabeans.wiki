@@ -1,5 +1,7 @@
 **Welcome to the Dopabeans Wiki!**
 
+<img src="https://github.com/favicon.ico" width="48">
+
 ![](https://i.postimg.cc/bYnZNhmS/246657675-943193803247129-1550235591412341221-n.jpg)
 
 In this Wiki the Dopabeans project Cozmos will be explained and access given to all sources, research material etc. that is part of the development and creation of this project. The Dopabeans team consist of six members: Ashleigh-Rae O'Neill, Brooke Powell, Cassandra Carse, Cassia Gully, Sophie Bates and Vanessa Ackermann. 

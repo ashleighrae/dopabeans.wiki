@@ -17,6 +17,7 @@ To view our conference poster, please visit the following link: https://www.canv
 To communicate the message of Cozmos, we have chosen to develop a **Social Media Strategy**. The promotional material is available on the platforms Facebook and Instagram. The goal of the strategy is to gain new users through social media. We chose the Social Media selected due to the age of the target audience, young adults (20-35), being active on these particular platforms. Using these platforms we can spread the message and information about Cozmos in a relaxed, creative and fun way. The main means of communication is through several posts, both informative and more fun memes. We want Cozmos to be connected with a relaxed and fun feeling of inclusivity - an online space for everyone but in particular designed with the ASD user in mind. A series of fun and inspirational hashtags and quotes are designed to help create a big online Cozmos community feeling. 
 
 For access to Facebook page: [Cozmos Facebook Page](https://www.facebook.com/cozmoscommunity) 
+
 For access to Instagram page: [Cozmos Instagram](https://www.instagram.com/cozmoscommunityy/)
 
 ## Promotional Poster 

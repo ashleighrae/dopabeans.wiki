@@ -16,6 +16,7 @@ For access to Facebook page: [Cozmos Facebook Page](https://www.facebook.com/coz
 For access to Instagram page: [Cozmos Instagram](https://www.instagram.com/cozmoscommunityy/)
 
 # Prototype
+The final prototype developed can be viewed through the GitHub [link](https://github.com/ashleighrae/dopabeans/wiki/Test) provided. The final prototype is a chrome extension web clipper that allows the user to create their own collections on the Cozmos website. Here users can share their special interests and hobbies with each other, chat and discover new friendships. 
 
 # Process
 ## Initial Research 
@@ -37,7 +38,7 @@ The key outcomes from the literature research were:
 * Awareness is important when wanting to enhance communication with individuals with ASD 
 
 ### Qualitative Enquiry 
-To obtain further information about our target audience we conducted three semi-structured interviews. The documentation of this can be found in the link below: 
+To obtain further information about our target audience we conducted three semi-structured interviews. The documentation of this can be found in the link: 
 [Interviews ](https://drive.google.com/drive/folders/1R9DT2f8QT-gKncRerRR3g8W-xArb4I1Y?usp=sharing)
 
 Next the team used qualitative surveys to get more user data, here 26 participants participated and could anonymously express their feelings about living with ASD. 
@@ -48,6 +49,16 @@ The key findings from the interviews were:
 * Special interest are important. It was expressed that special interests made it easier for the participants to communicate and was something they could talk a lot about.  
 * Is is important to the participants not to be placed into certain degrees of ASD or boxes. When developing a solution we should therefore not try to develop for a certain "degree" of ASD but rather a solution that everyone can use but in particular accommodates ASD users. 
 
+*** Ethnographic study and partial Auto Ethnography 
+We quickly discovered that it was important to study the online environments that exists within the ASD space. This let us dive into Facebook and Reddit's many fora and groups about ASD. We conducted our research by observing the posts and the online environment, while at the same time interaction with users through a post. Apart from this one of our members have significant experience within the environment and was able to contribute with important findings throughout the whole research process. 
+Online fora and posts: [Fora and posts ](https://drive.google.com/drive/folders/1-4tBqLcXCsx7xjQfqqcRgQJt-4QFQIiT?usp=sharing)
+
+Key findings were: 
+* The online groups are difficult to interact with, unless you yourself identify as an individual with ASD. Most groups would not allow research and to join groups you will often be asked to promise to not share the content. 
+* Reddit was a great way of gathering data about the group 
+* There exists great support in the environment for development of solutions to individuals with ASD  
+
+
 ### Existing Solutions
 To understand what solutions currently exists within this space, the team undertook a small research task on finding out what existing solutions exists. 
 
@@ -57,15 +68,22 @@ Key findings:
 ## Design Process Framework 
 
 ### Framework 
+
 ### User Testing 
 User testing analysis: https://miro.com/app/board/o9J_lpO14YQ=/
 
-Functionality Results:
-
 ### Analysis of User Testing 
-![](file:///Users/brookepowell/Desktop/Functionality%20Results.png)
+The key themes, & future implications and features.
 
 ### Future Design Guidelines
+From the User Testing undertaken we have developed the following future Design Guidelines and Principles for us to follow in the next iteration of the project: 
+1. 
+2. 
+3.
+4.
+5.
+
+By following these Design Guidelines we will ensure to keep a user centred focus in the development of the final product. 
 
 ## Stand Up Week 8  
 The scope of the first Stand Up in week 8 was to introduce the audience to our selected space, initial research and provide an overview of how we would continue our work and design process. 
@@ -90,9 +108,15 @@ The PowerPoint from Week 10 is to be found here:
 * It is important to focus on the technical aspect and your prototype now. 
 * It is okay with a limited amount of test users, given the circumstances and choice of target audience. 
 
-## Limitations
+## Limitations, Challenges and Reflection
+In our project work the limitations have been: 
+* Participants: ASD is a challenging and existing space to study, it takes time to create the right connections and find participants. We now understand how to connect within this space and for future works it will be interesting connection with 2-3 ASD individuals in a Co-Design workshop or activity to further develop the product. 
+* Web clipper: Using our current prototype the user is able to use the chrome extension to copy the link of the resource desired, for future works this will be a web clipper (screenshoot) of content directly into the users collection. 
+* Messaging and chat: In the current prototype the users is able to connect with other users through a simple chat system connected to the individuals board. For future works we would like this to include a private messaging system, so that the users can continue their conversation. 
+* Safety: We have an ethical responsibility to keep Cozmos a safe space and avoid Fake-news and inappropriate content. This will be done through the Social Media strategy securing the right individuals join and a profile system that connects individual users to all content that they create or contribute with.  
 
 # Project Management 
-include a timeline from the beginning, repository, task boards, etc. 
+This project timeline and scope has been managed using GitHub, by creating issues assigned to individual team members. Overall the work has been divided into development and UX/UI work. All members have contributed to all steps of development and are familiar with the work of the other team members. Communication has primarily been through Facebook Messenger and weekly meetings on Wednesday and Thursdays in the designated studio sessions. 
+
 
 # References

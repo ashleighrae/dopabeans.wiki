@@ -1,8 +1,6 @@
 **Welcome to the Dopabeans Wiki!**
 
-<img src="https://github.com/favicon.ico" width="48">
-
-![](https://i.postimg.cc/bYnZNhmS/246657675-943193803247129-1550235591412341221-n.jpg)
+<img src="https://postimg.cc/hzNHWzZF" width="100">
 
 In this Wiki the Dopabeans project Cozmos will be explained and access given to all sources, research material etc. that is part of the development and creation of this project. The Dopabeans team consist of six members: Ashleigh-Rae O'Neill, Brooke Powell, Cassandra Carse, Cassia Gully, Sophie Bates and Vanessa Ackermann. 
 
@@ -20,6 +18,14 @@ To communicate the message of Cozmos, we have chosen to develop a **Social Media
 
 For access to Facebook page: [Cozmos Facebook Page](https://www.facebook.com/cozmoscommunity) 
 For access to Instagram page: [Cozmos Instagram](https://www.instagram.com/cozmoscommunityy/)
+
+## Promotional Poster 
+
+<img src="https://postimg.cc/Mv31W7bj" width="100">
+
+## Cozmos Logo 
+
+<img src="https://i.postimg.cc/bYnZNhmS/246657675-943193803247129-1550235591412341221-n.jpg" width="100">
 
 # Prototype
 The final prototype developed can be viewed through the GitHub [link](https://github.com/ashleighrae/dopabeans/wiki/Test) provided. The final prototype is a chrome extension web clipper that allows the user to create their own collections on the Cozmos website. Here users can share their special interests and hobbies with each other, chat, and discover new friendships. 

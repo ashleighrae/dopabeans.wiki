@@ -24,13 +24,35 @@ To discover the problem space of adults with ASD we started out with some initia
 
 ### Literature 
 We conducted literature research into a wide range of sources. Below is the link to our document library in Zotero: 
-[Dopabeans Zotero Library](https://www.zotero.org/groups/4391016/2021_socialmobile/collections/DGT8GVZ6)
+[Dopabeans Zotero Library](https://www.zotero.org/groups/4391016/2021_socialmobile/collections/DGT8GVZ6) 
+All members of the team shared their reading to the Dopabeans Zotero and read through what the other members had added to the library. 
+Key findings were written down and used for the first assessment. 
+
+Literature research collection: [Literature Research Document ](https://docs.google.com/document/d/1CBclrYHzB-8Bbz6XdS2PldAsXrQlEXXNWAcYdP1Hj5M/edit?usp=sharing)
+
+The key outcomes from the literature research were: 
+* The is limited research conducted within the space of female ASD individuals. Most of the research focus on men or children. This often results in a later debut of diagnosis for women
+* Computer mediated communication is often preferred by individuals with ASD 
+* Communication can be difficult for individuals with ASD - this is both due to internal and external factors 
+* Awareness is important when wanting to enhance communication with individuals with ASD 
 
 ### Qualitative Enquiry 
 To obtain further information about our target audience we conducted three semi-structured interviews. The documentation of this can be found in the link below: 
 [Interviews ](https://drive.google.com/drive/folders/1R9DT2f8QT-gKncRerRR3g8W-xArb4I1Y?usp=sharing)
 
+Next the team used qualitative surveys to get more user data, here 26 participants participated and could anonymously express their feelings about living with ASD. 
+Survey, results and findings: [Surveys](https://drive.google.com/drive/folders/12KC_ckl0vbCPXwoJ9v4a7DDDlCvBTAls?usp=sharing)
+
+The key findings from the interviews were: 
+* Gender is not of great importance to the participants. Female identifying ASD individuals wanted to connect across of genders and had no particular interest in what gender the persons they would connect with were. 
+* Special interest are important. It was expressed that special interests made it easier for the participants to communicate and was something they could talk a lot about.  
+* Is is important to the participants not to be placed into certain degrees of ASD or boxes. When developing a solution we should therefore not try to develop for a certain "degree" of ASD but rather a solution that everyone can use but in particular accommodates ASD users. 
+
 ### Existing Solutions
+To understand what solutions currently exists within this space, the team undertook a small research task on finding out what existing solutions exists. 
+
+Key findings:
+* AAC: Augmentative Alternative Communication - ASD individuals would sometimes prefer to express themselves through other measures than speech. AAC are methods that are used in addition or instead of speech to express one self. 
 
 ## Design Process Framework 
 
@@ -51,9 +73,10 @@ The PowerPoint from Week 8 is to be found here:
 [Stand Up Week 8 ](https://docs.google.com/presentation/d/1AeKGcGeg_WND1QzqNPgTL5LfSIMi0oq4kU1xQ-thRA8/edit?usp=sharing)
 
 ### Feedback  
-The feedback provided to the team in week 8 was overall 
-* The research conducted I very thorough and shows a good research process 
-* 
+The feedback provided to the team in week 8 was overall: 
+* The research conducted is very thorough and shows a good research process! 
+* Try to bring focus towards what product you would like to create, it is okay to start creating a prototype that might later not quite fit the users and then try again using the research findings. 
+* Innovative idea to be doing a self designed design activity to explore user needs 
 
 
 ## Stand Up Week 10 
@@ -61,6 +84,9 @@ The feedback provided to the team in week 8 was overall
 The PowerPoint from Week 10 is to be found here: 
 [Stand Up Week 10 ](https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.canva.com%2Fdesign%2FDAEsCv_zTkc%2F4zm9r-oH7ZyjkL_Erv4p3g%2Fview%3Futm_content%3DDAEsCv_zTkc%26utm_campaign%3Ddesignshare%26utm_medium%3Dlink%26utm_source%3Dpublishsharelink&h=AT3bf5TUVedlLQj2gd_ObRSVXWEVZYh8WWcBjYiFPyCwFznx4S5pLmDetQOELsLNCgrzN112wcJwh863cLFgW2DBb5yLNJS7bNqzGUZQ7rEGFiH3z_6jqN3ExllCpFEu_QquMiutV1p1&s=1)
 ### Feedback
+* Excellent user research, very thorough. 
+* It is important to focus on the technical aspect and your prototype now. 
+* It is okay with a limited amount of test users, given the circumstances and choice of target audience. 
 
 ## Limitations
 

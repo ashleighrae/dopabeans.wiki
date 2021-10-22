@@ -9,7 +9,7 @@ Social & Mobile Computing DECO3500 Sem. 2 2021
 # Project Overview
 The project Cozmos is a Social & Mobile Computing project created with the goal of making communication and the creation of friendships easier for adults with ASD. 
 
-A full project overview on Github is provided via. the following link: https://github.com/ashleighrae/dopabeans/wiki/Test 
+A full project overview on Github is provided via. the following link (ReadMe file included in this link): https://github.com/ashleighrae/dopabeans
 
 To view our conference poster, please visit the following link: https://www.canva.com/design/DAEswNLrofk/2yBr0sEGgN6iWNDBhNZF4Q/view?utm_content=DAEswNLrofk&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton
 

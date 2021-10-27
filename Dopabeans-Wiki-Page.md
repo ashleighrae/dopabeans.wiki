@@ -90,7 +90,7 @@ Two design frameworks were mainly used as inspiration for our design process.
 2. [The Design Location Dependence Framework:](http://designforlocation.org). This Framework was used to make sure our solution would result in an interactive experience that was both playful and location dependent. We especially used the framework to understand and guide the significance of a strong "Foundation" for our design. "People" and "Resources" were key factors influencing our initial research and guiding us towards creating a problem statement. For the second part of the framework "The Experience" we created a "Narrative" about the young adult with ASD that wanted to create meaningful connections online, but simply was missing a creative free tool to obtain these friendships. The narrative was mainly created from our research findings and later from user testing. Lastly an important aspect of the framework is the "Public Face" to follow this we created a [Social Media Strategy](https://www.canva.com/design/DAEtWPrtCEQ/uYnCl3VN8_vQ9RmOgqs6XA/view?utm_content=DAEtWPrtCEQ&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton) that will represent and showcase how Cozmos will spread into the ASD community and hopefully make a difference. 
 
 ### User Testing 
-User testing summarised results: https://miro.com/app/board/o9J_lpO14YQ=/
+User testing summarised results: https://miro.com/app/board/o9J_lpO14YQ=/?invite_link_id=423039054279
 
 User testing raw data:
 https://drive.google.com/drive/folders/1-NM-ASrsPBbWj2u_Z4r83qDAtTPELdxI
